@@ -1,9 +1,9 @@
 # ČSFD Extended
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0868AC?logo=jquery&logoColor=white)
-![Tampermonkey](https://img.shields.io/badge/Tampermonkey-222222?logo=tampermonkey&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4A31C3?logo=eslint&logoColor=white)
+![JavaScript](https://shieldcn.dev/badge/JavaScript.svg?color=F7DF1E&logo=javascript&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![jQuery](https://shieldcn.dev/badge/jQuery.svg?color=0868AC&logo=jquery&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Tampermonkey](https://shieldcn.dev/badge/Tampermonkey.svg?color=222222&logo=tampermonkey&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![ESLint](https://shieldcn.dev/badge/ESLint.svg?color=4A31C3&logo=eslint&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
 
 Tampermonkey script that extends ČSFD title pages with additional useful information.
 
